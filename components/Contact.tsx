@@ -3,10 +3,10 @@ const contactItems = [
     icon: '📍',
     label: 'Adres',
     content: (
-      <>
-        <p className="font-sans text-gray-700 text-base">Piekoszowska 111A/7</p>
-        <p className="font-sans text-gray-700 text-base">25-632 Kielce</p>
-      </>
+      <div className="text-center">
+        <p className="font-sans text-gray-700 text-base break-words">Piekoszowska 111A/7</p>
+        <p className="font-sans text-gray-700 text-base break-words">25-632 Kielce</p>
+      </div>
     ),
   },
   {
@@ -15,7 +15,7 @@ const contactItems = [
     content: (
       <a
         href="tel:880703730"
-        className="font-sans text-gray-700 text-base transition-colors duration-200 hover:text-gold cursor-pointer"
+        className="font-sans text-gray-700 text-base transition-colors duration-200 hover:text-gold cursor-pointer text-center block break-words"
       >
         880 703 730
       </a>
@@ -29,7 +29,7 @@ const contactItems = [
         href="https://www.instagram.com/centrum_kosmetyczne_kielce?igsh=MWJqZHkzcWducGx0eQ%3D%3D&utm_source=qr"
         target="_blank"
         rel="noopener noreferrer"
-        className="font-sans text-gray-700 text-base transition-colors duration-200 hover:text-gold break-all cursor-pointer"
+        className="font-sans text-gray-700 text-base transition-colors duration-200 hover:text-gold break-all cursor-pointer text-center block"
       >
         @centrum_kosmetyczne_kielce
       </a>
@@ -57,42 +57,44 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Single centered column */}
-        <div className="max-w-[600px] mx-auto">
-
-          {/* Contact items — column on mobile, row on desktop */}
-          <div className="flex flex-col sm:flex-row items-start sm:justify-center gap-8">
-            {contactItems.map((item) => (
-              <div key={item.label} className="flex items-start gap-4 w-full sm:w-auto">
-                <div
-                  className="rounded-full bg-gold-light flex items-center justify-center shrink-0"
-                  style={{ width: '50px', height: '50px', fontSize: '20px' }}
-                >
-                  {item.icon}
-                </div>
-                <div>
-                  <p
-                    className="font-sans text-bordo font-medium text-sm uppercase mb-1"
-                    style={{ letterSpacing: '0.1em' }}
-                  >
-                    {item.label}
-                  </p>
-                  {item.content}
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Button — full width mobile, auto desktop */}
-          <div className="flex justify-center mt-10">
-            <a
-              href="tel:880703730"
-              className="w-full sm:w-auto text-center px-12 py-4 bg-bordo text-cream font-medium text-base rounded-full transition-colors duration-200 hover:bg-bordo-dark cursor-pointer"
+        {/* Contact cards grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mx-auto max-w-3xl">
+          {contactItems.map((item) => (
+            <div
+              key={item.label}
+              className="flex flex-col items-center p-6 bg-white rounded-2xl max-w-sm mx-auto w-full"
+              style={{ border: '1px solid rgba(201,168,76,0.30)' }}
             >
-              Zadzwoń i umów wizytę
-            </a>
-          </div>
+              {/* Icon circle */}
+              <div
+                className="rounded-full bg-gold-light flex items-center justify-center mx-auto"
+                style={{ width: '50px', height: '50px', fontSize: '20px' }}
+              >
+                {item.icon}
+              </div>
 
+              {/* Label */}
+              <p
+                className="font-sans text-bordo font-medium text-sm uppercase text-center mt-3 mb-2"
+                style={{ letterSpacing: '0.1em' }}
+              >
+                {item.label}
+              </p>
+
+              {/* Value */}
+              {item.content}
+            </div>
+          ))}
+        </div>
+
+        {/* Button */}
+        <div className="flex justify-center mt-10">
+          <a
+            href="tel:880703730"
+            className="w-full sm:w-auto text-center px-12 py-4 bg-bordo text-cream font-medium text-base rounded-full transition-colors duration-200 hover:bg-bordo-dark cursor-pointer"
+          >
+            Zadzwoń i umów wizytę
+          </a>
         </div>
       </div>
     </section>
