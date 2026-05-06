@@ -3,7 +3,7 @@ const reviews = [
     name: 'Anna K.',
     role: 'Stała klientka',
     content:
-      'Jestem klientką Centrum Kosmetycznego od ponad trzech lat i nigdy się nie zawiodłam. Zabiegi na twarz zrobiły cuda dla mojej cery, a panie zawsze podchodzą do mnie z pełnym profesjonalizmem i ciepłem. Polecam z całego serca!',
+      'Jestem klientką Salonu kosmetycznego od ponad trzech lat i nigdy się nie zawiodłam. Zabiegi na twarz zrobiły cuda dla mojej cery, a panie zawsze podchodzą do mnie z pełnym profesjonalizmem i ciepłem. Polecam z całego serca!',
     rating: 5,
   },
   {

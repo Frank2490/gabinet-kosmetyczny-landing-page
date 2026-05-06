@@ -19,10 +19,10 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#hero" className="flex flex-col leading-tight shrink-0">
           <span className="font-display text-gold text-lg md:text-2xl tracking-wide whitespace-nowrap">
-            Centrum Kosmetyczne
+            Salon kosmetyczny
           </span>
           <span className="text-gold-light text-[10px] md:text-xs tracking-[0.2em] uppercase">
-            Kielce
+            Warszawa
           </span>
         </a>
 

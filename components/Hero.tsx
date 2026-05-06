@@ -9,7 +9,7 @@ export default function Hero() {
       {/* Background image */}
       <Image
         src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920&q=80"
-        alt="Salon kosmetyczny Centrum Kosmetyczne Kielce"
+        alt="Salon kosmetyczny Warszawa"
         fill
         priority
         className="object-cover object-center"
@@ -40,7 +40,7 @@ export default function Hero() {
             className="text-gold uppercase tracking-widest mb-4 font-sans"
             style={{ fontSize: '13px', letterSpacing: '0.18em' }}
           >
-            Twoje miejsce piękna w Kielcach
+            Twoje miejsce piękna w Warszawie
           </p>
 
           {/* Heading */}

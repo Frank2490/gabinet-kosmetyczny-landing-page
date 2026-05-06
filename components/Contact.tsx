@@ -4,8 +4,8 @@ const contactItems = [
     label: 'Adres',
     content: (
       <div className="text-center">
-        <p className="font-sans text-gray-700 text-base break-words">Piekoszowska 111A/7</p>
-        <p className="font-sans text-gray-700 text-base break-words">25-632 Kielce</p>
+        <p className="font-sans text-gray-700 text-base break-words">Marszałkowska 42/8</p>
+        <p className="font-sans text-gray-700 text-base break-words">00-672 Warszawa</p>
       </div>
     ),
   },

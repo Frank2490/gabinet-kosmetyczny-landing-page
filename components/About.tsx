@@ -34,7 +34,7 @@ export default function About() {
               <div className="relative rounded-2xl overflow-hidden z-10 h-[340px] sm:h-[420px] lg:h-[560px]">
                 <Image
                   src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=800&q=80"
-                  alt="Zespół Centrum Kosmetycznego Kielce"
+                  alt="Zespół Salonu kosmetycznego Warszawa"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -67,7 +67,7 @@ export default function About() {
             <div className="w-16 h-0.5 bg-gold mt-4" />
 
             <p className="font-sans text-gray-600 text-base leading-relaxed mt-6">
-              Centrum Kosmetyczne Kielce to miejsce, gdzie profesjonalizm spotyka się z pasją.
+              Salon kosmetyczny Warszawa to miejsce, gdzie profesjonalizm spotyka się z pasją.
               Od ponad 8 lat tworzymy wyjątkowe doświadczenia dla naszych klientek, dbając
               o każdy detal i indywidualne podejście do każdej osoby.
             </p>

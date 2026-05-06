@@ -13,8 +13,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Centrum Kosmetyczne Kielce",
-  description: "Profesjonalny salon kosmetyczny w Kielcach. Zabiegi pielęgnacyjne, makijaż, stylizacja.",
+  title: "Salon kosmetyczny Warszawa",
+  description: "Profesjonalny salon kosmetyczny w Warszawie. Zabiegi pielęgnacyjne, makijaż, stylizacja.",
 };
 
 export default function RootLayout({
