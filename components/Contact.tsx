@@ -1,6 +1,8 @@
+import { MapPin, Phone, AtSign } from 'lucide-react';
+
 const contactItems = [
   {
-    icon: '📍',
+    Icon: MapPin,
     label: 'Adres',
     content: (
       <div className="text-center">
@@ -10,7 +12,7 @@ const contactItems = [
     ),
   },
   {
-    icon: '📞',
+    Icon: Phone,
     label: 'Telefon',
     content: (
       <a
@@ -22,7 +24,7 @@ const contactItems = [
     ),
   },
   {
-    icon: '📸',
+    Icon: AtSign,
     label: 'Instagram',
     content: (
       <a
@@ -68,9 +70,9 @@ export default function Contact() {
               {/* Icon circle */}
               <div
                 className="rounded-full bg-gold-light flex items-center justify-center mx-auto"
-                style={{ width: '50px', height: '50px', fontSize: '20px' }}
+                style={{ width: '50px', height: '50px' }}
               >
-                {item.icon}
+                <item.Icon size={22} strokeWidth={1.5} className="text-gold-dark" />
               </div>
 
               {/* Label */}

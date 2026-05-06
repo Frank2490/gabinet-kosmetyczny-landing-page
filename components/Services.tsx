@@ -1,41 +1,43 @@
+import { Sparkles, Eye, Palette, Leaf, Brush, Wind } from 'lucide-react';
+
 const services = [
   {
-    icon: '💅',
+    Icon: Sparkles,
     name: 'Manicure & Pedicure',
     description:
       'Kompleksowa pielęgnacja dłoni i stóp z użyciem najwyższej jakości produktów.',
     price: 'od 80 zł',
   },
   {
-    icon: '✨',
+    Icon: Eye,
     name: 'Stylizacja Rzęs',
     description:
       'Przedłużanie i zagęszczanie rzęs metodą 1:1, objętościową lub rosyjską.',
     price: 'od 180 zł',
   },
   {
-    icon: '💄',
+    Icon: Palette,
     name: 'Makijaż',
     description:
       'Makijaż dzienny, wieczorowy oraz okolicznościowy dopasowany do Twoich potrzeb.',
     price: 'od 150 zł',
   },
   {
-    icon: '🌿',
+    Icon: Leaf,
     name: 'Zabiegi na Twarz',
     description:
       'Profesjonalne zabiegi pielęgnacyjne i oczyszczające dostosowane do typu skóry.',
     price: 'od 120 zł',
   },
   {
-    icon: '🎨',
+    Icon: Brush,
     name: 'Henna & Laminacja Brwi',
     description:
       'Stylizacja, henna i laminacja brwi dla idealnie zdefiniowanego spojrzenia.',
     price: 'od 60 zł',
   },
   {
-    icon: '🕯️',
+    Icon: Wind,
     name: 'Masaż Relaksacyjny',
     description:
       'Relaksacyjny masaż całego ciała w aromatycznym otoczeniu naszego salonu.',
@@ -74,8 +76,8 @@ export default function Services() {
               className="bg-white border border-gold-light/50 rounded-2xl p-8 flex flex-col transition-all duration-300 hover:shadow-lg hover:border-gold"
             >
               {/* Icon circle */}
-              <div className="w-14 h-14 rounded-full bg-gold-light flex items-center justify-center text-2xl mb-4 shrink-0">
-                {service.icon}
+              <div className="w-14 h-14 rounded-full bg-gold-light flex items-center justify-center mb-4 shrink-0">
+                <service.Icon size={24} strokeWidth={1.5} className="text-gold-dark" />
               </div>
 
               {/* Name */}
