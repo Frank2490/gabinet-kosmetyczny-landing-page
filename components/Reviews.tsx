@@ -31,29 +31,29 @@ function initials(name: string) {
 
 export default function Reviews() {
   return (
-    <section id="opinie" className="bg-bordo py-24">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="opinie" className="bg-bordo py-16 lg:py-24">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Section header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 lg:mb-16">
           <p
             className="text-gold uppercase font-sans mb-3"
             style={{ fontSize: '13px', letterSpacing: '0.18em' }}
           >
             Opinie
           </p>
-          <h2 className="font-display text-cream text-4xl mb-4">
+          <h2 className="font-display text-cream text-3xl md:text-4xl mb-4">
             Co mówią nasze klientki
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
         </div>
 
         {/* Cards grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 md:gap-8">
           {reviews.map((review) => (
             <div
               key={review.name}
-              className="rounded-2xl p-8 flex flex-col"
+              className="rounded-2xl p-6 md:p-8 flex flex-col"
               style={{
                 backgroundColor: '#4A0E22',
                 border: '1px solid rgba(201,168,76,0.20)',

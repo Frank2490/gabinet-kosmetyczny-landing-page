@@ -41,18 +41,18 @@ const contactItems = [
 
 export default function Contact() {
   return (
-    <section id="kontakt" className="bg-cream py-24">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="kontakt" className="bg-cream py-16 lg:py-24">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Section header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 lg:mb-16">
           <p
             className="text-gold uppercase font-sans mb-3"
             style={{ fontSize: '13px', letterSpacing: '0.18em' }}
           >
             Kontakt
           </p>
-          <h2 className="font-display text-bordo text-4xl mb-4">Umów wizytę</h2>
+          <h2 className="font-display text-bordo text-3xl md:text-4xl mb-4">Umów wizytę</h2>
           <div className="w-16 h-0.5 bg-gold mx-auto mb-3" />
           <p className="font-sans text-gray-500 text-lg mt-3">
             Skontaktuj się z nami i zadbaj o siebie już dziś

@@ -17,9 +17,9 @@ const highlights = [
 
 export default function About() {
   return (
-    <section id="o-nas" className="bg-cream py-24">
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="flex flex-col lg:flex-row items-center gap-16">
+    <section id="o-nas" className="bg-cream py-16 lg:py-24">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
 
           {/* Left column — image */}
           <div className="w-full lg:w-1/2 shrink-0">
@@ -60,7 +60,7 @@ export default function About() {
               O nas
             </p>
 
-            <h2 className="font-display text-bordo text-4xl leading-tight">
+            <h2 className="font-display text-bordo text-3xl md:text-4xl leading-tight">
               Pasja do piękna<br />od ponad 8 lat
             </h2>
 

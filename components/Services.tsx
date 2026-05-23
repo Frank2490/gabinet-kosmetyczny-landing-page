@@ -47,18 +47,18 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="uslugi" className="bg-cream py-24">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="uslugi" className="bg-cream py-16 lg:py-24">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Section header */}
-        <div className="text-center mb-16">
+        <div className="text-center mb-10 lg:mb-16">
           <p
             className="text-gold uppercase tracking-widest font-sans mb-3"
             style={{ fontSize: '13px', letterSpacing: '0.18em' }}
           >
             Co oferujemy
           </p>
-          <h2 className="font-display text-bordo text-4xl mb-4">
+          <h2 className="font-display text-bordo text-3xl md:text-4xl mb-4">
             Nasze usługi
           </h2>
           <div className="w-16 h-0.5 bg-gold mx-auto mb-5" />
@@ -69,11 +69,11 @@ export default function Services() {
         </div>
 
         {/* Cards grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-8">
           {services.map((service) => (
             <div
               key={service.name}
-              className="bg-white border border-gold-light/50 rounded-2xl p-8 flex flex-col transition-all duration-300 hover:shadow-lg hover:border-gold"
+              className="bg-white border border-gold-light/50 rounded-2xl p-6 md:p-8 flex flex-col transition-all duration-300 hover:shadow-lg hover:border-gold"
             >
               {/* Icon circle */}
               <div className="w-14 h-14 rounded-full bg-gold-light flex items-center justify-center mb-4 shrink-0">

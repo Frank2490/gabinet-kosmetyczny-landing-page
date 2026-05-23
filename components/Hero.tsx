@@ -44,7 +44,7 @@ export default function Hero() {
           </p>
 
           {/* Heading */}
-          <h1 className="font-display text-white text-3xl md:text-5xl leading-tight mb-5">
+          <h1 className="font-display text-white text-3xl sm:text-4xl md:text-5xl leading-tight mb-5">
             Odkryj swoją<br />
             wyjątkową piękność
           </h1>

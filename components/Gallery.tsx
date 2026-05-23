@@ -35,26 +35,26 @@ const photos = [
 
 export default function Gallery() {
   return (
-    <section id="galeria" className="py-24" style={{ backgroundColor: '#4A0E22' }}>
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="galeria" className="py-16 lg:py-24" style={{ backgroundColor: '#4A0E22' }}>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Section header */}
-        <div className="text-center mb-12">
+        <div className="text-center mb-8 md:mb-12">
           <p
             className="text-gold uppercase font-sans mb-3"
             style={{ fontSize: '13px', letterSpacing: '0.18em' }}
           >
             Nasze realizacje
           </p>
-          <h2 className="font-display text-cream text-4xl mb-4">Galeria</h2>
+          <h2 className="font-display text-cream text-3xl md:text-4xl mb-4">Galeria</h2>
           <div className="w-16 h-0.5 bg-gold mx-auto" />
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
 
           {/* Photo 1 — tall on desktop, uniform on mobile */}
-          <div className="relative rounded-2xl overflow-hidden group h-[280px] lg:h-auto lg:row-span-2">
+          <div className="relative rounded-2xl overflow-hidden group h-[180px] sm:h-[280px] lg:h-auto lg:row-span-2">
             <div className="h-full lg:min-h-[500px]">
               <Image
                 src={photos[0].src}
@@ -71,7 +71,7 @@ export default function Gallery() {
           {photos.slice(1).map((photo) => (
             <div
               key={photo.src}
-              className="relative rounded-2xl overflow-hidden group h-[280px] lg:h-[240px]"
+              className="relative rounded-2xl overflow-hidden group h-[180px] sm:h-[280px] lg:h-[240px]"
             >
               <Image
                 src={photo.src}

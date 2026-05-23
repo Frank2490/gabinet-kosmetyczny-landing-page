@@ -12,11 +12,11 @@ const INSTAGRAM_URL =
 
 export default function Footer() {
   return (
-    <footer style={{ backgroundColor: '#4A0E22' }} className="pt-16 pb-8">
-      <div className="max-w-6xl mx-auto px-6">
+    <footer style={{ backgroundColor: '#4A0E22' }} className="pt-12 md:pt-16 pb-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Top three columns */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 text-center md:text-left">
 
           {/* Column 1 — Logo & description */}
           <div className="flex flex-col items-center md:items-start">
